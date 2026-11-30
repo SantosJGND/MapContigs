@@ -1,0 +1,60 @@
+@SQ	SN:ref_chr1	LN:340
+@SQ	SN:ref_chr2	LN:340
+@PG	ID:minimap2	PN:minimap2	VN:2.24-r1122	CL:minimap2 -ax asm5 -o /home/bioinf/Desktop/CODE/INSA/TOOLS/map_contigs/test_data/output/alignments.sam /home/bioinf/Desktop/CODE/INSA/TOOLS/map_contigs/test_data/reference.fa /home/bioinf/Desktop/CODE/INSA/TOOLS/map_contigs/test_data/contigs.fa
+contig_001	4	*	0	0	*	*	0	0	ATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGC	*	rl:i:0
+contig_002	4	*	0	0	*	*	0	0	ATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGC	*	rl:i:0
+contig_003	4	*	0	0	*	*	0	0	TTTTTAAAAAGGGGGCCCCCAAAAAGGGGGCCCCCAAAAAGGGGGCCCCC	*	rl:i:0
+contig_004	4	*	0	0	*	*	0	0	GGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCC	*	rl:i:0
+contig_005	4	*	0	0	*	*	0	0	NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN	*	rl:i:0
+contig_006_random	4	*	0	0	*	*	0	0	ATCGATCGATCGATCGATCGATCGATCGATCGATCGATCGATCGATCGATCGATCGATCGATCGATC	*	rl:i:0
+contig_007	16	ref_chr1	31	0	204M	*	0	0	GCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCAT	*	NM:i:0	ms:i:204	AS:i:204	nn:i:0	tp:A:P	cm:i:93	s1:i:203	s2:i:203	de:f:0	rl:i:0
+contig_007	256	ref_chr1	89	0	204M	*	0	0	*	*	NM:i:0	ms:i:204	AS:i:204	nn:i:0	tp:A:S	cm:i:93	s1:i:203	de:f:0	rl:i:0
+contig_007	272	ref_chr1	91	0	204M	*	0	0	*	*	NM:i:0	ms:i:204	AS:i:204	nn:i:0	tp:A:S	cm:i:93	s1:i:203	de:f:0	rl:i:0
+contig_007	256	ref_chr1	9	0	204M	*	0	0	*	*	NM:i:0	ms:i:204	AS:i:204	nn:i:0	tp:A:S	cm:i:93	s1:i:203	de:f:0	rl:i:0
+contig_007	256	ref_chr1	33	0	204M	*	0	0	*	*	NM:i:0	ms:i:204	AS:i:204	nn:i:0	tp:A:S	cm:i:93	s1:i:203	de:f:0	rl:i:0
+contig_007	256	ref_chr1	129	0	204M	*	0	0	*	*	NM:i:0	ms:i:204	AS:i:204	nn:i:0	tp:A:S	cm:i:93	s1:i:203	de:f:0	rl:i:0
+contig_007	256	ref_chr1	61	0	204M	*	0	0	*	*	NM:i:0	ms:i:204	AS:i:204	nn:i:0	tp:A:S	cm:i:93	s1:i:203	de:f:0	rl:i:0
+contig_007	272	ref_chr1	67	0	204M	*	0	0	*	*	NM:i:0	ms:i:204	AS:i:204	nn:i:0	tp:A:S	cm:i:93	s1:i:203	de:f:0	rl:i:0
+contig_007	256	ref_chr1	53	0	204M	*	0	0	*	*	NM:i:0	ms:i:204	AS:i:204	nn:i:0	tp:A:S	cm:i:93	s1:i:203	de:f:0	rl:i:0
+contig_007	272	ref_chr1	99	0	204M	*	0	0	*	*	NM:i:0	ms:i:204	AS:i:204	nn:i:0	tp:A:S	cm:i:93	s1:i:203	de:f:0	rl:i:0
+contig_007	256	ref_chr1	49	0	204M	*	0	0	*	*	NM:i:0	ms:i:204	AS:i:204	nn:i:0	tp:A:S	cm:i:93	s1:i:203	de:f:0	rl:i:0
+contig_007	272	ref_chr1	39	0	204M	*	0	0	*	*	NM:i:0	ms:i:204	AS:i:204	nn:i:0	tp:A:S	cm:i:93	s1:i:203	de:f:0	rl:i:0
+contig_007	256	ref_chr1	45	0	204M	*	0	0	*	*	NM:i:0	ms:i:204	AS:i:204	nn:i:0	tp:A:S	cm:i:93	s1:i:203	de:f:0	rl:i:0
+contig_007	272	ref_chr1	35	0	204M	*	0	0	*	*	NM:i:0	ms:i:204	AS:i:204	nn:i:0	tp:A:S	cm:i:93	s1:i:203	de:f:0	rl:i:0
+contig_007	256	ref_chr1	121	0	204M	*	0	0	*	*	NM:i:0	ms:i:204	AS:i:204	nn:i:0	tp:A:S	cm:i:93	s1:i:203	de:f:0	rl:i:0
+contig_007	256	ref_chr1	25	0	204M	*	0	0	*	*	NM:i:0	ms:i:204	AS:i:204	nn:i:0	tp:A:S	cm:i:93	s1:i:203	de:f:0	rl:i:0
+contig_007	256	ref_chr1	93	0	204M	*	0	0	*	*	NM:i:0	ms:i:204	AS:i:204	nn:i:0	tp:A:S	cm:i:93	s1:i:203	de:f:0	rl:i:0
+contig_007	256	ref_chr1	29	0	204M	*	0	0	*	*	NM:i:0	ms:i:204	AS:i:204	nn:i:0	tp:A:S	cm:i:93	s1:i:203	de:f:0	rl:i:0
+contig_007	272	ref_chr1	87	0	204M	*	0	0	*	*	NM:i:0	ms:i:204	AS:i:204	nn:i:0	tp:A:S	cm:i:93	s1:i:203	de:f:0	rl:i:0
+contig_007	256	ref_chr1	1	0	204M	*	0	0	*	*	NM:i:0	ms:i:204	AS:i:204	nn:i:0	tp:A:S	cm:i:93	s1:i:203	de:f:0	rl:i:0
+contig_007	256	ref_chr1	97	0	204M	*	0	0	*	*	NM:i:0	ms:i:204	AS:i:204	nn:i:0	tp:A:S	cm:i:93	s1:i:203	de:f:0	rl:i:0
+contig_007	272	ref_chr1	123	0	204M	*	0	0	*	*	NM:i:0	ms:i:204	AS:i:204	nn:i:0	tp:A:S	cm:i:93	s1:i:203	de:f:0	rl:i:0
+contig_007	272	ref_chr1	19	0	204M	*	0	0	*	*	NM:i:0	ms:i:204	AS:i:204	nn:i:0	tp:A:S	cm:i:93	s1:i:203	de:f:0	rl:i:0
+contig_007	256	ref_chr1	109	0	204M	*	0	0	*	*	NM:i:0	ms:i:204	AS:i:204	nn:i:0	tp:A:S	cm:i:93	s1:i:203	de:f:0	rl:i:0
+contig_007	256	ref_chr1	69	0	204M	*	0	0	*	*	NM:i:0	ms:i:204	AS:i:204	nn:i:0	tp:A:S	cm:i:93	s1:i:203	de:f:0	rl:i:0
+contig_007	272	ref_chr1	15	0	204M	*	0	0	*	*	NM:i:0	ms:i:204	AS:i:204	nn:i:0	tp:A:S	cm:i:93	s1:i:203	de:f:0	rl:i:0
+contig_007	256	ref_chr1	21	0	204M	*	0	0	*	*	NM:i:0	ms:i:204	AS:i:204	nn:i:0	tp:A:S	cm:i:93	s1:i:203	de:f:0	rl:i:0
+contig_007	272	ref_chr1	103	0	204M	*	0	0	*	*	NM:i:0	ms:i:204	AS:i:204	nn:i:0	tp:A:S	cm:i:93	s1:i:203	de:f:0	rl:i:0
+contig_007	272	ref_chr1	59	0	204M	*	0	0	*	*	NM:i:0	ms:i:204	AS:i:204	nn:i:0	tp:A:S	cm:i:93	s1:i:203	de:f:0	rl:i:0
+contig_007	272	ref_chr1	23	0	204M	*	0	0	*	*	NM:i:0	ms:i:204	AS:i:204	nn:i:0	tp:A:S	cm:i:93	s1:i:203	de:f:0	rl:i:0
+contig_007	272	ref_chr1	51	0	204M	*	0	0	*	*	NM:i:0	ms:i:204	AS:i:204	nn:i:0	tp:A:S	cm:i:93	s1:i:203	de:f:0	rl:i:0
+contig_007	272	ref_chr1	83	0	204M	*	0	0	*	*	NM:i:0	ms:i:204	AS:i:204	nn:i:0	tp:A:S	cm:i:93	s1:i:203	de:f:0	rl:i:0
+contig_007	256	ref_chr1	85	0	204M	*	0	0	*	*	NM:i:0	ms:i:204	AS:i:204	nn:i:0	tp:A:S	cm:i:93	s1:i:203	de:f:0	rl:i:0
+contig_007	272	ref_chr1	127	0	204M	*	0	0	*	*	NM:i:0	ms:i:204	AS:i:204	nn:i:0	tp:A:S	cm:i:93	s1:i:203	de:f:0	rl:i:0
+contig_007	256	ref_chr1	57	0	204M	*	0	0	*	*	NM:i:0	ms:i:204	AS:i:204	nn:i:0	tp:A:S	cm:i:93	s1:i:203	de:f:0	rl:i:0
+contig_007	256	ref_chr1	65	0	204M	*	0	0	*	*	NM:i:0	ms:i:204	AS:i:204	nn:i:0	tp:A:S	cm:i:93	s1:i:203	de:f:0	rl:i:0
+contig_007	272	ref_chr1	95	0	204M	*	0	0	*	*	NM:i:0	ms:i:204	AS:i:204	nn:i:0	tp:A:S	cm:i:93	s1:i:203	de:f:0	rl:i:0
+contig_007	272	ref_chr1	43	0	204M	*	0	0	*	*	NM:i:0	ms:i:204	AS:i:204	nn:i:0	tp:A:S	cm:i:93	s1:i:203	de:f:0	rl:i:0
+contig_007	272	ref_chr1	71	0	204M	*	0	0	*	*	NM:i:0	ms:i:204	AS:i:204	nn:i:0	tp:A:S	cm:i:93	s1:i:203	de:f:0	rl:i:0
+contig_007	256	ref_chr1	125	0	204M	*	0	0	*	*	NM:i:0	ms:i:204	AS:i:204	nn:i:0	tp:A:S	cm:i:93	s1:i:203	de:f:0	rl:i:0
+contig_007	272	ref_chr1	119	0	204M	*	0	0	*	*	NM:i:0	ms:i:204	AS:i:204	nn:i:0	tp:A:S	cm:i:93	s1:i:203	de:f:0	rl:i:0
+contig_007	256	ref_chr1	41	0	204M	*	0	0	*	*	NM:i:0	ms:i:204	AS:i:204	nn:i:0	tp:A:S	cm:i:93	s1:i:203	de:f:0	rl:i:0
+contig_007	256	ref_chr1	13	0	204M	*	0	0	*	*	NM:i:0	ms:i:204	AS:i:204	nn:i:0	tp:A:S	cm:i:93	s1:i:203	de:f:0	rl:i:0
+contig_007	256	ref_chr1	73	0	204M	*	0	0	*	*	NM:i:0	ms:i:204	AS:i:204	nn:i:0	tp:A:S	cm:i:93	s1:i:203	de:f:0	rl:i:0
+contig_007	256	ref_chr1	5	0	204M	*	0	0	*	*	NM:i:0	ms:i:204	AS:i:204	nn:i:0	tp:A:S	cm:i:93	s1:i:203	de:f:0	rl:i:0
+contig_007	256	ref_chr1	133	0	204M	*	0	0	*	*	NM:i:0	ms:i:204	AS:i:204	nn:i:0	tp:A:S	cm:i:93	s1:i:203	de:f:0	rl:i:0
+contig_007	272	ref_chr1	107	0	204M	*	0	0	*	*	NM:i:0	ms:i:204	AS:i:204	nn:i:0	tp:A:S	cm:i:93	s1:i:203	de:f:0	rl:i:0
+contig_007	272	ref_chr1	79	0	204M	*	0	0	*	*	NM:i:0	ms:i:204	AS:i:204	nn:i:0	tp:A:S	cm:i:93	s1:i:203	de:f:0	rl:i:0
+contig_007	272	ref_chr1	75	0	204M	*	0	0	*	*	NM:i:0	ms:i:204	AS:i:204	nn:i:0	tp:A:S	cm:i:93	s1:i:203	de:f:0	rl:i:0
+contig_007	272	ref_chr1	27	0	204M	*	0	0	*	*	NM:i:0	ms:i:204	AS:i:204	nn:i:0	tp:A:S	cm:i:93	s1:i:203	de:f:0	rl:i:0
+contig_007	272	ref_chr1	3	0	204M	*	0	0	*	*	NM:i:0	ms:i:204	AS:i:204	nn:i:0	tp:A:S	cm:i:93	s1:i:203	de:f:0	rl:i:0
