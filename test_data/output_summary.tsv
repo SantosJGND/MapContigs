@@ -1,8 +1,0 @@
-contig	status	ref	start	end	length	mapq	score
-contig_001	unmapped	NA	NA	NA	68	NA	NA
-contig_002	unmapped	NA	NA	NA	136	NA	NA
-contig_003	unmapped	NA	NA	NA	50	NA	NA
-contig_004	unmapped	NA	NA	NA	68	NA	NA
-contig_005	unmapped	NA	NA	NA	50	NA	NA
-contig_006_random	unmapped	NA	NA	NA	67	NA	NA
-contig_007	mapped	ref_chr1	31	234	204	0	204
